@@ -8,7 +8,7 @@
 		size = 450
 	}
 
-'	aristocrats = {
+	aristocrats = {
 		culture = akan
 		religion = protestant
 		size = 250
